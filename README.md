@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hi, I'm Akilan A. 👋
 
-## Getting Started
+**Computer Science undergraduate at SRM Institute of Science and Technology (2024–2028)**
 
-First, run the development server:
+Interested in building practical software across **full-stack development, backend systems, AI/ML and automation**.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+I enjoy taking projects from an idea to a working application—designing user flows, building interfaces, integrating APIs, working with data, and setting up development environments.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## What I'm working with
+- **Languages:** Python, Java, C, C++, JavaScript, TypeScript, SQL
+- **Web:** HTML, CSS, React, Next.js, Tailwind CSS
+- **Development:** REST APIs, Git, GitHub, Docker, Linux
+- **Areas of interest:** Software engineering, full-stack development, AI/ML applications, workflow automation
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Selected work
+### Klyora — E-commerce web application
+A web application project focused on storefront experience, reusable UI components and application structure.
+**Stack:** TypeScript, JavaScript, React, Tailwind CSS
+[View repository](https://github.com/Akilanan/klyora-online-1)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### AI Automation / YouTube Workflow
+A Python-based automation project exploring scripts and repeatable workflow tasks.
+**Stack:** Python, automation
+[View repository](https://github.com/Akilanan/automation-ai-youtube)
 
-## Learn More
+### ERPNext / PCNC Workspace
+A project workspace involving ERPNext, container-based setup and supporting operational workflows.
+**Stack:** Python, ERPNext, Docker, Linux
+[View repository](https://github.com/Akilanan/erpnext-pcnc-workspace)
 
-To learn more about Next.js, take a look at the following resources:
+## Experience
+**AI & Application Development Intern — Parthasarathy CNC Technology Pvt. Ltd.**
+*June 2026*
+- Contributed to AI-assisted application development and workflow automation initiatives.
+- Supported digital process-improvement work and application workflows in an industrial environment.
+- Gained practical exposure to automation tools and application development.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Currently interested in
+- Software engineering and full-stack internships
+- Python-based AI/ML applications
+- Backend development, APIs and automation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Find me online
+- [LinkedIn](https://www.linkedin.com/in/a-akilan-422ba8392/)
+- [GitHub](https://github.com/Akilanan)
+- Email: [12akilan2007@gmail.com](mailto:12akilan2007@gmail.com)
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*This profile highlights projects and experience that I have worked on. Repository documentation will contain implementation details, setup instructions and current project status.*

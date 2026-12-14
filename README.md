@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,55:132B45,100:0F766E&height=190&section=header&text=Akilan%20A.&fontSize=54&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Development%20%7C%20Backend%20%7C%20Applied%20AI&descAlignY=60&descSize=16&animation=fadeIn" alt="Akilan — software development, backend and applied AI" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,55:123A46,100:0F766E&height=185&section=header&text=Akilan%20A.&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Engineering%20%7C%20Backend%20%7C%20Applied%20AI&descAlignY=60&descSize=15&animation=fadeIn" alt="Akilan A. — software engineering, backend and applied AI" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=650&lines=I+like+building+things+that+solve+real+problems.;Learning+by+shipping%2C+testing%2C+and+improving.;Currently+exploring+backend+systems+and+applied+AI." alt="A short introduction to what I build and learn" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=650&lines=Building+useful+software%2C+one+iteration+at+a+time.;Exploring+backend+systems+and+full-stack+engineering.;Learning+through+testing%2C+debugging%2C+and+shipping." alt="Building useful software, exploring backend systems, and learning through shipping" />
 </p>
 
-<h3 align="center">CSE student · SRM Institute of Science and Technology, Kattankulathur</h3>
+<h3 align="center">CSE (Core) · SRM Institute of Science and Technology, Kattankulathur</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/a-akilan-422ba8392/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -18,83 +18,101 @@
 
 ## About
 
-I'm a Computer Science student at SRM KTR who learns best by making things. I enjoy taking an idea, turning it into a working application, and then going back to improve the parts that don't work well.
+I'm a Computer Science and Engineering student at SRM KTR. I enjoy turning real workflows into usable software: understanding the problem, shaping the data, building the interface and API, and improving the result through testing.
 
-Most of my recent work has been around full-stack applications, backend workflows, dashboards, automation, and small experiments with applied AI. I'm still building my fundamentals, so I try to document what works, what doesn't, and what needs more work instead of presenting every prototype as a finished product.
+My current interests are **software engineering, full-stack and backend development, and practical AI applications**. I'm looking for internship opportunities in **Bengaluru or remotely** where I can contribute, learn from experienced developers, and strengthen my engineering fundamentals.
 
-I'm interested in **software development, full-stack/backend engineering, and practical AI applications**. I'm open to internship opportunities and learning from teams that build useful software.
-
-## Projects I'm working on
+## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Akilanan/prana-production-app">PRANA · CNC Production Tracking</a></h3>
-      <p>A production-tracking prototype for CNC teams, with shift-wise output entry and Plan vs Actual reporting.</p>
-      <p><sub>React · Vite · Supabase · PostgreSQL · Recharts</sub></p>
-      <p><a href="https://github.com/Akilanan/prana-production-app">View repository →</a></p>
+      <h3><a href="https://github.com/Akilanan/Studio-Emerge-Application">Detailer Performance &amp; Appraisal Tracker</a></h3>
+      <p>Replaces a manual appraisal spreadsheet with a versioned scoring rubric, a shared deterministic scoring engine, role-based workflows, and period-to-year roll-ups.</p>
+      <ul>
+        <li>60 scoring-engine tests, including boundary cases.</li>
+        <li>Scoring rules verified against the source workbook.</li>
+        <li>Snapshots rubric versions so historical evaluations remain reproducible.</li>
+      </ul>
+      <p><sub>TypeScript · NestJS · React · Prisma · PostgreSQL · Vitest</sub></p>
+      <p><a href="https://github.com/Akilanan/Studio-Emerge-Application/actions">CI checks</a> · <a href="https://github.com/Akilanan/Studio-Emerge-Application">Source code</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Akilanan/hr-app">PeopleHub · People Management</a></h3>
-      <p>A full-stack HR workspace for employee records, career history, performance reviews, learning goals, and KPI dashboards.</p>
-      <p><sub>React · TypeScript · Node.js · Express · Prisma · SQLite</sub></p>
-      <p><a href="https://github.com/Akilanan/hr-app">View repository →</a></p>
+      <h3><a href="https://github.com/Akilanan/prana-production-app">PRANA · CNC Production Tracking</a></h3>
+      <p>A production-tracking prototype for CNC teams, with shift-wise output entry, machine planning, and Plan vs Actual reporting.</p>
+      <ul>
+        <li>Operator, supervisor, and administrator workflows.</li>
+        <li>Local demo and a Supabase-backed deployment path.</li>
+        <li>Documents RLS policies, Edge Functions, and audit events.</li>
+      </ul>
+      <p><sub>React · Vite · Supabase · PostgreSQL · Recharts</sub></p>
+      <p><a href="https://github.com/Akilanan/prana-production-app/actions">CI checks</a> · <a href="https://github.com/Akilanan/prana-production-app">Source code</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Akilanan/Resume-Screener">TalentAI · Resume Processing Prototype</a></h3>
-      <p>An asynchronous resume-processing workflow with a recruiter-facing interface and queued jobs. Screening scores are mock output, not a validated hiring model.</p>
-      <p><sub>Python · FastAPI · React · RabbitMQ · PostgreSQL · Redis · Docker</sub></p>
-      <p><a href="https://github.com/Akilanan/Resume-Screener">View repository →</a></p>
+      <h3><a href="https://github.com/Akilanan/hr-app">PeopleHub · People Management</a></h3>
+      <p>A full-stack HR workspace covering employee records, career history, performance reviews, learning goals, and KPI dashboards.</p>
+      <ul>
+        <li>Role-scoped Admin, HR, Manager, and Employee workflows.</li>
+        <li>API permission and integration tests.</li>
+        <li>Prisma 7 / PostgreSQL migration is under review in a draft PR.</li>
+      </ul>
+      <p><sub>React · TypeScript · Node.js · Express · Prisma · SQLite</sub></p>
+      <p><a href="https://github.com/Akilanan/hr-app/actions">CI checks</a> · <a href="https://github.com/Akilanan/hr-app">Source code</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Akilanan/klyora-online-1">Klyora · Storefront Prototype</a></h3>
-      <p>A responsive boutique storefront exploring product discovery, filters, cart and wishlist interactions, and editorial layouts.</p>
-      <p><sub>React · TypeScript · Vite · Tailwind CSS</sub></p>
-      <p><a href="https://github.com/Akilanan/klyora-online-1">View repository →</a></p>
+      <h3><a href="https://github.com/Akilanan/Resume-Screener">TalentAI · Resume Processing Prototype</a></h3>
+      <p>An asynchronous document-processing workflow connecting a recruiter-facing interface to queued backend jobs.</p>
+      <ul>
+        <li>PDF upload and processing flow with RabbitMQ.</li>
+        <li>FastAPI backend with PostgreSQL and Redis.</li>
+        <li>Screening scores are illustrative mock output, not a validated hiring model.</li>
+      </ul>
+      <p><sub>Python · FastAPI · React · RabbitMQ · PostgreSQL · Redis · Docker</sub></p>
+      <p><a href="https://github.com/Akilanan/Resume-Screener">Source code</a></p>
     </td>
   </tr>
 </table>
 
-A few other experiments live in my repositories, including Java coursework and Python-based content workflow automation. I keep the main focus here on projects with a clearer problem, implementation, and README.
+**More experiments:** [Klyora storefront prototype](https://github.com/Akilanan/klyora-online-1) · [All repositories](https://github.com/Akilanan?tab=repositories)
 
-## What I use
+## Tools I've used
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nodejs,express,fastapi,postgres,sqlite,supabase,docker,git,github,tailwind,vite&perline=8" alt="Technologies used across my projects" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nodejs,nestjs,fastapi,postgres,sqlite,supabase,docker,githubactions,git&perline=7" alt="Languages, frameworks, databases and tools used across my projects" />
 </p>
 
-I'm most comfortable discussing the tools I've actually used in my projects. I'm still developing depth in several of them.
+**Languages:** TypeScript, JavaScript, Python, Java  
+**Frontend:** React, Vite, Tailwind CSS  
+**Backend:** Node.js, Express, NestJS, FastAPI, REST APIs  
+**Data &amp; infrastructure:** PostgreSQL, SQLite, Prisma, Supabase, Docker, RabbitMQ, Redis  
+**Workflow:** Git, GitHub Actions, automated tests, CI
+
+This reflects tools used across projects and coursework; it is not a claim of expert-level proficiency in every technology.
 
 ## Experience
 
-**AI & Application Development Intern** · Parthasarathy CNC Technology Pvt. Ltd.
+**AI &amp; Application Development Intern** · Parthasarathy CNC Technology Pvt. Ltd.
 
-Application-development internship experience. I keep this section focused on the role rather than adding responsibilities or impact figures that aren't documented here.
+Application-development internship experience.
 
-## Achievements & interests
+## Education &amp; interests
 
-- **Academics:** Computer Science & Engineering (Core), SRM Institute of Science and Technology · CGPA: **8.3/10** · Expected graduation: **2028**.
-- **Hackathons:** Participated in a hackathon and got experience working through an idea under a time constraint. I don't claim a placement or prize.
-- **Sports:** Athlete with sports-award recognition. Sport has been a big part of how I've built discipline, consistency, and team habits.
+- **B.Tech — Computer Science &amp; Engineering (Core)**, SRM Institute of Science and Technology, Kattankulathur.
+- **CGPA:** 8.3/10 · **Expected graduation:** 2028.
+- **Hackathons:** Participated in a hackathon; interested in building and presenting practical solutions with a team.
+- **Sports:** Athlete with sports-award recognition; sport has helped me build consistency, discipline, and teamwork.
 
-## Currently learning
+## What I'm improving now
 
-- Building reliable APIs and understanding backend design decisions.
-- Authentication, authorization, data protection, and deployment basics.
-- Writing tests that catch real problems instead of only checking the happy path.
-- Applying AI where it makes a workflow more useful—not just adding it for the label.
-
-## A few GitHub stats
-
-<p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Akilanan&show_icons=true&hide_border=true&bg_color=0B1020&title_color=5EEAD4&icon_color=A78BFA&text_color=CBD5E1" alt="GitHub statistics" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akilanan&layout=compact&hide_border=true&bg_color=0B1020&title_color=5EEAD4&text_color=CBD5E1" alt="Most used programming languages" />
-</p>
+- Designing backend APIs and understanding system boundaries.
+- Authentication, authorization, and responsible secret management.
+- Writing useful tests and debugging end-to-end workflows.
+- Explaining architecture and trade-offs clearly.
 
 ---
 
 <p align="center">
-  <em>Learning in public. Building one project at a time.</em>
+  <em>Learning in public · Building with purpose · Improving with every iteration</em>
 </p>

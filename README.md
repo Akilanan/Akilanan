@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Computer Science & Engineering (Core) · SRM Institute of Science and Technology</strong><br />
-  2024–2028 · CGPA 8.3/10 · India
+  Expected graduation: 2028 · CGPA: 8.3/10 · India
 </p>
 
 <p align="center">

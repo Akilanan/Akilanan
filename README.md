@@ -51,12 +51,9 @@ A resume-processing prototype exploring asynchronous job queues and recruiter-fa
 
 ## Experience
 
-**AI & Application Development Intern — Parthasarathy CNC Technology Pvt. Ltd.**  
-*June 2026*
+**AI & Application Development Intern — Parthasarathy CNC Technology Pvt. Ltd.**
 
-- Contributed to AI-assisted application development and workflow automation initiatives.
-- Supported digital process-improvement work and application workflows in an industrial setting.
-- Gained practical exposure to building and improving software used in operational workflows.
+Internship experience in an application-development setting.
 
 ## Technical toolkit
 

@@ -27,6 +27,17 @@ My current interests are **software engineering, full-stack and backend developm
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/Akilanan/Studio-Emerge-Application">Detailer Performance &amp; Appraisal Tracker</a></h3>
+      <p>Replaces a manual appraisal spreadsheet with a versioned scoring rubric, a shared deterministic scoring engine, role-based workflows, and period-to-year roll-ups.</p>
+      <ul>
+        <li>60 scoring-engine tests, including boundary cases.</li>
+        <li>Scoring rules verified against the source workbook.</li>
+        <li>Snapshots rubric versions so historical evaluations remain reproducible.</li>
+      </ul>
+      <p><sub>TypeScript · NestJS · React · Prisma · PostgreSQL · Vitest</sub></p>
+      <p><a href="https://github.com/Akilanan/Studio-Emerge-Application/actions">CI checks</a> · <a href="https://github.com/Akilanan/Studio-Emerge-Application">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Akilanan/klyora-online-1">Klyora · E-commerce Storefront</a></h3>
       <p>A responsive boutique storefront prototype exploring product discovery, editorial layouts, and the shopping experience.</p>
       <ul>
@@ -37,6 +48,8 @@ My current interests are **software engineering, full-stack and backend developm
       <p><sub>React · TypeScript · Vite · Tailwind CSS · Shopify Liquid</sub></p>
       <p><a href="https://github.com/Akilanan/klyora-online-1/actions">CI checks</a> · <a href="https://github.com/Akilanan/klyora-online-1">Source code</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Akilanan/prana-production-app">PRANA · CNC Production Tracking</a></h3>
       <p>A production-tracking prototype for CNC teams, with shift-wise output entry, machine planning, and Plan vs Actual reporting.</p>
@@ -48,8 +61,6 @@ My current interests are **software engineering, full-stack and backend developm
       <p><sub>React · Vite · Supabase · PostgreSQL · Recharts</sub></p>
       <p><a href="https://github.com/Akilanan/prana-production-app/actions">CI checks</a> · <a href="https://github.com/Akilanan/prana-production-app">Source code</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Akilanan/hr-app">PeopleHub · People Management</a></h3>
       <p>A full-stack HR workspace covering employee records, career history, performance reviews, learning goals, and KPI dashboards.</p>
@@ -61,6 +72,8 @@ My current interests are **software engineering, full-stack and backend developm
       <p><sub>React · TypeScript · Node.js · Express · Prisma · SQLite</sub></p>
       <p><a href="https://github.com/Akilanan/hr-app/actions">CI checks</a> · <a href="https://github.com/Akilanan/hr-app">Source code</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Akilanan/Resume-Screener">TalentAI · Resume Processing Prototype</a></h3>
       <p>An asynchronous document-processing workflow connecting a recruiter-facing interface to queued backend jobs.</p>
@@ -72,10 +85,13 @@ My current interests are **software engineering, full-stack and backend developm
       <p><sub>Python · FastAPI · React · RabbitMQ · PostgreSQL · Redis · Docker</sub></p>
       <p><a href="https://github.com/Akilanan/Resume-Screener">Source code</a></p>
     </td>
+    <td width="50%" valign="top">
+      <h3>What I focus on</h3>
+      <p>Useful workflows, maintainable APIs, clear data models, role-aware access, and tests that verify real behavior.</p>
+      <p>These are portfolio prototypes and learning projects. Their descriptions reflect the implemented and documented state, not a claim that they are production deployments.</p>
+    </td>
   </tr>
 </table>
-
-**More experiments:** [All repositories](https://github.com/Akilanan?tab=repositories)
 
 ## Tools I've used
 

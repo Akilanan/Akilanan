@@ -1,53 +1,77 @@
-# Akilan A.
+<h1 align="center">Akilan A.</h1>
 
-**Computer Science & Engineering (Core) undergraduate at SRM Institute of Science and Technology**  
-2024–2028 · CGPA: 8.3/10 · India
+<p align="center">
+  <strong>Computer Science & Engineering (Core) · SRM Institute of Science and Technology</strong><br />
+  2024–2028 · CGPA 8.3/10 · India
+</p>
 
-I build practical web and backend applications, with a focus on full-stack development, workflow automation, data-backed business tools and AI-enabled prototypes. I like turning a real workflow into a usable application: understanding the users, modelling the data, building the interface and API, and documenting how to run and verify the result.
+<p align="center">
+  <a href="https://www.linkedin.com/in/a-akilan-422ba8392/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:12akilan2007@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Akilanan"><img src="https://img.shields.io/badge/GitHub-Akilanan-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
-I am currently looking for **Software Engineering, Full-Stack, Backend and Applied AI internships**. Bengaluru and remote opportunities are of interest.
+I'm an undergraduate developer interested in **full-stack engineering, backend systems, and practical automation**. I enjoy turning real workflows into usable software: modelling the data, building the API and interface, and making the result easier to test and maintain.
 
-## Selected projects
+I'm currently looking for **Software Engineering, Full-Stack, Backend, and Applied AI internship opportunities** in Bengaluru or remotely.
 
-### [Detailer Appraisal Tracker](https://github.com/Akilanan/Studio-Emerge-Application)
-A multi-app appraisal and performance-tracking system built around a configurable scoring rubric for engineering/detailing teams.
+## Featured work
 
-- Built a separate deterministic TypeScript scoring package so scoring rules can be tested independently of the API and UI.
-- Supports configurable role/level weightings, scoring bands, period roll-ups and yearly appraisal calculations.
-- Uses a NestJS API, Prisma, PostgreSQL-oriented data model and React web application.
-- Includes a scoring test suite and domain documentation.
+### [Detailer Performance & Appraisal Tracker](https://github.com/Akilanan/Studio-Emerge-Application)
+[![CI](https://github.com/Akilanan/Studio-Emerge-Application/actions/workflows/ci.yml/badge.svg)](https://github.com/Akilanan/Studio-Emerge-Application/actions/workflows/ci.yml)
 
-**Stack:** TypeScript, NestJS, Prisma, PostgreSQL, React, Vitest.
+A performance and appraisal application for engineering/detailing teams, built around a configurable scoring rubric.
+
+- Isolates the scoring rules in a dependency-free TypeScript package.
+- Supports rubric versions, role-based weightings, scoring bands, and period/year roll-ups.
+- Includes **60 automated scoring tests** and domain documentation based on the source workbook.
+
+**Technologies:** TypeScript, NestJS, React, Prisma, PostgreSQL, Vitest.
+
+### [PRANA — CNC Production Tracking](https://github.com/Akilanan/prana-production-app)
+[![CI](https://github.com/Akilanan/prana-production-app/actions/workflows/ci.yml/badge.svg)](https://github.com/Akilanan/prana-production-app/actions/workflows/ci.yml)
+
+A production-tracking prototype for CNC teams, covering shift-wise output entry and Plan vs Actual reporting.
+
+- Separates the local demonstration data layer from the Supabase-backed path.
+- Models operator, supervisor, and administrator workflows.
+- Documents database migrations, access policies, audit events, and deployment checks.
+
+**Technologies:** React, JavaScript, Vite, Tailwind CSS, Supabase, PostgreSQL.
 
 ### [PeopleHub — People Management System](https://github.com/Akilanan/hr-app)
-A full-stack people-management application covering employee history, promotions, salary changes, performance reviews, learning goals and KPI monitoring.
+[![CI](https://github.com/Akilanan/hr-app/actions/workflows/ci.yml/badge.svg)](https://github.com/Akilanan/hr-app/actions/workflows/ci.yml)
 
-- Organises employee events and review history into employee profiles.
-- Uses role-based access for Admin, HR, Manager and Employee workflows.
-- Includes a dashboard for performance and financial/career progression data.
-- Documents local setup, production configuration and API tests.
+A full-stack people-management application for employee history, promotions, performance reviews, learning goals, and KPI dashboards.
 
-**Stack:** React, TypeScript, Node.js, Express, Prisma, SQLite, JWT, Recharts.
+- Uses role-scoped workflows for Admin, HR, Manager, and Employee roles.
+- Tracks employee events and performance/career history.
+- Includes API integration tests, type-checks, linting, and production builds in CI.
 
-### [PRANA — Production Tracking App](https://github.com/Akilanan/prana-production-app)
-A production-planning prototype for CNC manufacturing teams, with shift-wise output capture and Plan vs Actual reporting.
-
-- Separates local demo storage from the Supabase-backed data layer.
-- Models operator, supervisor and admin workflows.
-- Documents PostgreSQL migrations, role-based access, audit events and duplicate-entry controls.
-- Supports reporting by component, shift and production period.
-
-**Stack:** React, Vite, Tailwind CSS, Supabase, PostgreSQL.
+**Technologies:** React, TypeScript, Node.js, Express, Prisma, SQLite, JWT, Recharts.
 
 ### [TalentAI — Resume Processing Prototype](https://github.com/Akilanan/Resume-Screener)
-A resume-processing prototype exploring asynchronous job queues and recruiter-facing candidate workflows.
 
-- FastAPI backend with a React frontend.
-- RabbitMQ-based asynchronous processing, PostgreSQL persistence and Redis-backed status/OTP flows.
-- Docker Compose development environment with Prometheus/Grafana configuration.
-- The local scoring path is a mock demonstration, not a validated hiring model. Security hardening and end-to-end verification are in progress.
+An exploration of asynchronous resume-processing workflows and recruiter-facing screens.
 
-**Stack:** Python, FastAPI, React, RabbitMQ, PostgreSQL, Redis, Docker.
+- Connects a React frontend and FastAPI backend to RabbitMQ, PostgreSQL, and Redis.
+- Demonstrates queued processing and illustrative screening output.
+- **Scoring is currently mock output, not a validated hiring model.** Security hardening is under review in [PR #1](https://github.com/Akilanan/Resume-Screener/pull/1).
+
+**Technologies:** Python, FastAPI, React, RabbitMQ, PostgreSQL, Redis, Docker.
+
+## Technical toolkit
+
+| Area | Technologies used in my projects |
+|---|---|
+| Languages | TypeScript, JavaScript, Python, SQL; coursework in C/C++ |
+| Frontend | React, Vite, Tailwind CSS |
+| Backend | Node.js, Express, FastAPI, NestJS, REST APIs |
+| Data | PostgreSQL, SQLite, Prisma, Supabase |
+| Tools | Git, GitHub Actions, Docker, RabbitMQ, Redis |
+| Testing | Vitest, API/integration tests, TypeScript checks |
+
+This list reflects tools I've used in projects and coursework; it is not a claim of expert-level proficiency.
 
 ## Experience
 
@@ -55,32 +79,19 @@ A resume-processing prototype exploring asynchronous job queues and recruiter-fa
 
 Internship experience in an application-development setting.
 
-## Technical toolkit
+## Current learning focus
 
-| Area | Tools and technologies used in projects |
-|---|---|
-| Languages | Python, JavaScript, TypeScript, SQL; coursework/exposure in C and C++ |
-| Frontend | React, Next.js, Vite, Tailwind CSS |
-| Backend | Node.js, Express, FastAPI, NestJS, REST APIs |
-| Data | PostgreSQL, SQLite, Prisma, Supabase |
-| Workflow & infrastructure | Docker, RabbitMQ, Redis, Git, GitHub Actions |
-| Testing & quality | Vitest, API/integration test workflows, TypeScript checks |
-
-I describe these as technologies I have used in projects, not as a claim of expert-level proficiency.
-
-## What I am working to improve
-
-- Writing more automated tests and improving debugging discipline.
-- Building secure backend APIs and understanding deployment boundaries.
-- Making project setup reproducible with clear environment configuration.
-- Explaining architecture, trade-offs and implementation decisions confidently.
+- Designing and testing backend APIs.
+- Improving authentication, authorization, and secret management.
+- Writing reliable automated tests and debugging unfamiliar code.
+- Documenting architecture, trade-offs, and reproducible setup steps.
 
 ## Contact
 
-- **Email:** [12akilan2007@gmail.com](mailto:12akilan2007@gmail.com)
 - **LinkedIn:** [a-akilan](https://www.linkedin.com/in/a-akilan-422ba8392/)
-- **GitHub:** [Akilanan](https://github.com/Akilanan)
+- **Email:** [12akilan2007@gmail.com](mailto:12akilan2007@gmail.com)
+- **GitHub:** [github.com/Akilanan](https://github.com/Akilanan)
 
 ---
 
-*Project descriptions reflect repository documentation and the current prototype status. Features, integrations and deployment readiness should be verified from the code before being used in production.*
+<sub>Project descriptions are based on the public repositories and their documented status. Prototypes and demo features should not be treated as production-ready systems.</sub>

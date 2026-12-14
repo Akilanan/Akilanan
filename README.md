@@ -27,15 +27,15 @@ My current interests are **software engineering, full-stack and backend developm
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Akilanan/Studio-Emerge-Application">Detailer Performance &amp; Appraisal Tracker</a></h3>
-      <p>Replaces a manual appraisal spreadsheet with a versioned scoring rubric, a shared deterministic scoring engine, role-based workflows, and period-to-year roll-ups.</p>
+      <h3><a href="https://github.com/Akilanan/klyora-online-1">Klyora · E-commerce Storefront</a></h3>
+      <p>A responsive boutique storefront prototype exploring product discovery, editorial layouts, and the shopping experience.</p>
       <ul>
-        <li>60 scoring-engine tests, including boundary cases.</li>
-        <li>Scoring rules verified against the source workbook.</li>
-        <li>Snapshots rubric versions so historical evaluations remain reproducible.</li>
+        <li>Product browsing, search, category and material filters.</li>
+        <li>Product quick view, variant selection, cart, and wishlist interactions.</li>
+        <li>Shopify theme integration and automated build/security checks.</li>
       </ul>
-      <p><sub>TypeScript · NestJS · React · Prisma · PostgreSQL · Vitest</sub></p>
-      <p><a href="https://github.com/Akilanan/Studio-Emerge-Application/actions">CI checks</a> · <a href="https://github.com/Akilanan/Studio-Emerge-Application">Source code</a></p>
+      <p><sub>React · TypeScript · Vite · Tailwind CSS · Shopify Liquid</sub></p>
+      <p><a href="https://github.com/Akilanan/klyora-online-1/actions">CI checks</a> · <a href="https://github.com/Akilanan/klyora-online-1">Source code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Akilanan/prana-production-app">PRANA · CNC Production Tracking</a></h3>
@@ -75,7 +75,7 @@ My current interests are **software engineering, full-stack and backend developm
   </tr>
 </table>
 
-**More experiments:** [Klyora storefront prototype](https://github.com/Akilanan/klyora-online-1) · [All repositories](https://github.com/Akilanan?tab=repositories)
+**More experiments:** [All repositories](https://github.com/Akilanan?tab=repositories)
 
 ## Tools I've used
 
